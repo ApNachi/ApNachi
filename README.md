@@ -12,5 +12,5 @@ I am a 3rd-year Computer Science student passionate about software development, 
 * 💻 Always open to collaborating on interesting projects
 
 ### 📫 How to reach me
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
-* **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+* **Email:** [your.email@example.com](mailto:angpaojitdee49@gmail.com)
+
