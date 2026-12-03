@@ -1,6 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&width=435&lines=Welcome+to+My+Bio)](https://git.io/typing-svg)
-
-# Hi there, I'm Thanachat Jitdee 👋
+# Hi there, I'm Thanachat Jitdee 
 
 I am a 3rd-year Computer Science student passionate about software development, clean code, and continuous learning.
 
